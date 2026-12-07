@@ -32,7 +32,7 @@ profile:
 
 ### projects
 
-- [Talkio](https://github.com/Talkio2026/swamp-hacks) — team-built sales conversation intelligence app.
+- [Talkio (Hackathon Winner)](https://github.com/Talkio2026/swamp-hacks) — team-built sales conversation intelligence app.
 - [RouteWise](https://github.com/ntoptchi/Actian-VectorAI) — intelligent route planning with safety briefings.
 - [GeoSight](https://github.com/ntoptchi/Semantic-Vantage) — satellite-powered environmental and geospatial intelligence platform.
 - [Feature Lifecycle Tracer](https://github.com/ntoptchi/lifecycle-tracer) — real-time feature tracking across GitHub, Linear, and Sentry.
